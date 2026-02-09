@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor Kyalo | Junior Developer</title>
+    <meta name="description"
+        content="Portfolio of Victor Kyalo, a passionate Junior Developer building modern web solutions.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/image.jpeg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#home">
+                    <img src="images/logo.jpeg" alt="VK Logo">
+                    <span>Victor Kyalo</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="name">Victor Kyalo</h1>
+                <h2 class="title">Junior Developer</h2>
+                <p class="description">I build accessible, pixel-perfect, and performant web experiences. Passionate
+                    about turning ideas into reality through code.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn primary">Get in Touch</a>
+                    <a href="#about" class="btn secondary">View My Work</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">'Victor Kyalo'</span>,
+  <span class="property">role</span>: <span class="string">'Junior Dev'</span>,
+  <span class="property">skills</span>: [<span class="string">'HTML'</span>, <span class="string">'CSS'</span>, <span class="string">'JS'</span>],
+  <span class="property">hardWorker</span>: <span class="boolean">true</span>
+};</code></pre>
+                </div>
+                <div class="blob"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container sticky-reveal">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="images/image.jpeg" alt="Victor Kyalo" class="about-photo">
+                    </div>
+                    <div class="about-text">
+                        <h3>Passionate about Web Technologies</h3>
+                        <p>I am a dedicated junior developer with a strong foundation in front-end technologies,
+                            currently based in Nairobi, Kenya. My journey into coding began with a curiosity for how
+                            things work on the web, which quickly turned into a passion for building intuitive and
+                            dynamic user interfaces.</p>
+
+                        <p>I specialize in translating design concepts into clean, semantic, and accessible
+                            HTML/CSS/JavaScript code. I am constantly learning and evolving, currently exploring modern
+                            frameworks and libraries to enhance my skillset. I believe in writing code that is not only
+                            functional but also maintainable and easy to read.</p>
+
+                        <p>When I'm not coding, I enjoy contributing to open-source projects, solving algorithmic
+                            challenges, and staying updated with the latest industry trends. I am eager to join a
+                            collaborative team where I can apply my skills and grow as a developer.</p>
+
+                        <div class="tech-stack">
+                            <h4>Tech Stack (Click to see details)</h4>
+                            <div class="tags">
+                                <button class="tech-btn" data-tech="html">HTML5</button>
+                                <button class="tech-btn" data-tech="css">CSS3</button>
+                                <button class="tech-btn" data-tech="js">JavaScript</button>
+                                <button class="tech-btn" data-tech="git">Git</button>
+                                <button class="tech-btn" data-tech="responsive">Responsive Design</button>
+                            </div>
+                            <div class="tech-details-container">
+                                <div class="tech-detail" id="html">
+                                    <h5>HTML5 Mastery</h5>
+                                    <p>I write semantic, accessible, and search-engine-optimized HTML markup. I
+                                        understand the importance of proper document structure and ARIA labels for
+                                        accessibility.</p>
+                                </div>
+                                <div class="tech-detail" id="css">
+                                    <h5>CSS3 Styling</h5>
+                                    <p>Proficient in modern CSS layout techniques (Flexbox, Grid), creating smooth
+                                        animations, and designing responsive interfaces that adapt to any screen size.
+                                    </p>
+                                </div>
+                                <div class="tech-detail" id="js">
+                                    <h5>JavaScript Logic</h5>
+                                    <p>Capable of DOM manipulation, handling asynchronous operations (Fetch API), and
+                                        implementing complex interactive logic using modern ES6+ syntax.</p>
+                                </div>
+                                <div class="tech-detail" id="git">
+                                    <h5>Version Control</h5>
+                                    <p>Experienced with Git workflows, including branching, merging, pull requests, and
+                                        resolving merge conflicts to maintain code integrity.</p>
+                                </div>
+                                <div class="tech-detail" id="responsive">
+                                    <h5>Responsive Layouts</h5>
+                                    <p>I assume a mobile-first approach, ensuring that interfaces provide an optimal
+                                        viewing experience across a wide range of devices.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">My Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>I build structured, accessible, and SEO-friendly websites using semantic HTML5. My focus is
+                            on writing clean, valid code that forms the backbone of the web.</p>
+                        <ul class="service-list">
+                            <li>Semantic HTML5</li>
+                            <li>SEO Best Practices</li>
+                            <li>Accessibility (WCAG)</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-paintbrush"></i>
+                        </div>
+                        <h3>Modern Styling</h3>
+                        <p>I create visually stunning and responsive interfaces using modern CSS3 techniques, including
+                            Flexbox, Grid, and Custom Properties (Variables).</p>
+                        <ul class="service-list">
+                            <li>Flexbox & Grid Layouts</li>
+                            <li>Responsive Design</li>
+                            <li>CSS Animations</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                        <h3>Interactive Web</h3>
+                        <p>I bring websites to life with Vanilla JavaScript, adding dynamic features, form validations,
+                            and smooth interactions without bloating the site.</p>
+                        <ul class="service-list">
+                            <li>DOM Manipulation</li>
+                            <li>API Integration</li>
+                            <li>ES6+ Features</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                        </div>
+                        <h3>Responsive Design</h3>
+                        <p>Ensuring your website looks amazing and functions flawlessly on all devices, from mobile
+                            phones to large desktop screens.</p>
+                        <ul class="service-list">
+                            <li>Mobile-First Approach</li>
+                            <li>Cross-Browser Compatibility</li>
+                            <li>Touch-Friendly Interfaces</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3>Performance</h3>
+                        <p>Optimizing websites for speed and efficiency to ensure fast load times and a smooth user
+                            experience.</p>
+                        <ul class="service-list">
+                            <li>Image Optimization</li>
+                            <li>Code Minification</li>
+                            <li>Lazy Loading</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-code-branch"></i>
+                        </div>
+                        <h3>Version Control</h3>
+                        <p>Using Git for efficient code management, tracking changes, and collaborating effectively on
+                            projects.</p>
+                        <ul class="service-list">
+                            <li>Git & GitHub</li>
+                            <li>Branch Management</li>
+                            <li>Commit Best Practices</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's Talk!</h3>
+                        <p>Have a project in mind or just want to say hi? Feel free to reach out.</p>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>victor.kyalo@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Victor Kyalo. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
